@@ -31,10 +31,6 @@ Awalnya memakai embedding Gemini, tetapi versi gratisnya dibatasi 30.000 token p
 <img width="1047" height="680" alt="Flow 2" src="https://github.com/user-attachments/assets/e4f89043-a35e-4669-bd1d-32ad77a32fba" />
 <img width="1365" height="767" alt="Playground" src="https://github.com/user-attachments/assets/4425915d-596c-4347-8e2b-c8d26fa49e84" />
 
-
-![Canvas](screenshots/flow-canvas.png)
-![Demo beasiswa](screenshots/demo-beasiswa.png)
-
 ## Batasan
 - Pertanyaan lanjutan yang sangat singkat kadang menghasilkan pencarian dokumen yang kurang lengkap
 - Dokumen karier baru mencakup CV dan surat lamaran
